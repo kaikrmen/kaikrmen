@@ -5,13 +5,21 @@
 # Carmen Cecilia León
 
 ```text
-      .-"-.      .-"-.
-    .' \|/ '.  .' \|/ '.       /\_/\
-    '--( @ )--''--( @ )--'     ( o.o )   shipping
-    .' /|\ '.  .' /|\ '.       > ^ <    to main
-      '-.-'      '-.-'        /|   |\
-        |   \/     |         (_|   |_)~~
-  ~~~~~~|~~~~~~~~~~|~~~~~~~~~~~~~~~~~~~~~~~~
+         .-.  .-.
+     .-.(   \/   ).-.
+    (   \.-""""-./   )
+  .--\ .'o0o00o0o'. /--.
+ (    |o0@0@00@0@0o|    )
+  '--/ '.0o0oo0o0.' \--'
+    (   /'-....-'\   )
+     '-'(   /\   )'-'         /\_____/\
+         '-'||'-'            /  o   o  \
+        .-. ||              (  =  v  =  )
+        \  \||  .-.          \   ---   /
+         '-.|| /  /           )       (    _
+            ||/.-'           /  |   |  \  ( \
+            ||              (___|___|___)__)/
+~^~"~^~~^~"~||~^~"~^~~^~"~^~~^~"~^~~^~"~^~~
 ```
 
 **Senior software engineer. I build the product, the backend that survives it, and the AI that lives inside.**
@@ -31,13 +39,13 @@ Four services, four languages, all live. Try to break them. I did.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://tenantboard.vercel.app"><img src="img/tenantboard.png" alt="A project board with four columns of cards"></a>
+      <a href="https://tenantboard.vercel.app"><img src="img/tenantboard.png" alt="An apartment building at night with a neon sign and neighbours behind the curtains"></a>
       <h3><a href="https://github.com/kaikrmen/tenantboard">tenantboard</a></h3>
       <p>A project board that people and AI assistants share under the same rules. PostgreSQL separates the tenants, and the UI, the API and the MCP server use one service layer.</p>
       <p>TypeScript · React · Fastify · PostgreSQL · MCP<br><a href="https://tenantboard.vercel.app">Open the demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://hookrelay-go.vercel.app"><img src="img/hookrelay.png" alt="A board with one lamp for each webhook delivery attempt"></a>
+      <a href="https://hookrelay-go.vercel.app"><img src="img/hookrelay.png" alt="A post office with glass tubes, run by pigeons"></a>
       <h3><a href="https://github.com/kaikrmen/hookrelay">hookrelay</a></h3>
       <p>A webhook relay with signed events, retries, dead letters and replay. It refuses to connect to internal addresses, even if DNS changes after the check.</p>
       <p>Go · PostgreSQL<br><a href="https://hookrelay-go.vercel.app">Open the demo</a></p>
@@ -82,6 +90,8 @@ Client code stays private. The numbers don't have to.
 ## Next
 
 Deeper into AI, every day, and then a master's degree in it. I want to know how you prove that an AI system works, instead of feeling that it does.
+
+<a href="https://kaikrmen.github.io/Yellow-Flowers/"><img src="img/yellow-flowers.png" width="420" alt="A sunflower drawn with characters, next to a black cat"></a>
 
 When I'm not doing that, I grow [yellow flowers](https://kaikrmen.github.io/Yellow-Flowers/) and [sunflowers in 3D](https://github.com/kaikrmen/Flores-Amarillas-V2). Someone has to.
 
