@@ -1,10 +1,30 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1200&color=F2B705&center=true&vCenter=true&width=640&height=48&lines=Hi%2C+I'm+Carmen+Cecilia;I+build+full-stack+products;I+teach+Claude+to+use+real+tools;I+also+plant+yellow+flowers" alt="Hi, I'm Carmen Cecilia. I build full-stack products, teach Claude to use real tools, and plant yellow flowers." />
+</p>
+
 # Carmen Cecilia León
 
-Senior software engineer in Maracaibo, Venezuela. I work remotely with teams in the US, Europe and Latin America.
+```text
+      .-"-.      .-"-.
+    .' \|/ '.  .' \|/ '.       /\_/\
+    '--( @ )--''--( @ )--'     ( o.o )   shipping
+    .' /|\ '.  .' /|\ '.       > ^ <    to main
+      '-.-'      '-.-'        /|   |\
+        |   \/     |         (_|   |_)~~
+  ~~~~~~|~~~~~~~~~~|~~~~~~~~~~~~~~~~~~~~~~~~
+```
+
+Senior software engineer, working remotely with teams in the US, Europe and Latin America.
 
 I build full-stack products and the AI systems inside them: MCP servers, RAG, agents, and the backend that keeps them honest. 6 years with TypeScript, React, Node.js, Python and AWS, the last 3 also with LLMs.
 
-[LinkedIn](https://www.linkedin.com/in/krmenkashi) · Open to remote roles
+<p>
+  <a href="https://www.linkedin.com/in/krmenkashi"><img src="https://img.shields.io/badge/LinkedIn-krmenkashi-11161C?style=for-the-badge" alt="LinkedIn: krmenkashi" /></a>
+  <a href="https://wa.me/584246312399"><img src="https://img.shields.io/badge/WhatsApp-say%20hi-11161C?style=for-the-badge&logo=whatsapp&logoColor=F2B705" alt="WhatsApp" /></a>
+  <img src="https://img.shields.io/github/followers/kaikrmen?style=for-the-badge&color=11161C&labelColor=11161C&label=followers" alt="GitHub followers" />
+</p>
+
+Open to remote roles, in English and Spanish.
 
 ## Live projects
 
@@ -63,3 +83,15 @@ I write the plan first, let Claude Code implement it in small steps, and review 
 ## For fun
 
 [Yellow Flowers](https://kaikrmen.github.io/Yellow-Flowers/) draws flowers for someone you love, and [Virtual Garden](https://github.com/kaikrmen/Flores-Amarillas-V2) lets you plant sunflowers in 3D and water them until they grow.
+
+## Toolbox
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,python,fastapi,go,java,spring,postgres,mongodb,redis,kafka,aws,docker,graphql,flutter&perline=9&theme=dark" alt="TypeScript, React, Next.js, Node.js, NestJS, Python, FastAPI, Go, Java, Spring, PostgreSQL, MongoDB, Redis, Kafka, AWS, Docker, GraphQL, Flutter" />
+</p>
+
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaikrmen&hide_border=true&background=11161C&ring=F2B705&fire=F2B705&currStreakLabel=F2B705&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9BA7B4&stroke=2A333D" alt="GitHub streak" />
+</p>
+
+Computer engineering at Universidad Rafael Belloso Chacín, and seven Anthropic Academy courses on Claude, MCP and agents.
