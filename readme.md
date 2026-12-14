@@ -14,9 +14,9 @@
   ~~~~~~|~~~~~~~~~~|~~~~~~~~~~~~~~~~~~~~~~~~
 ```
 
-Senior software engineer, working remotely with teams in the US, Europe and Latin America.
+**Senior software engineer. I build products end to end, and the AI systems inside them.**
 
-I build full-stack products and the AI systems inside them: MCP servers, RAG, agents, and the backend that keeps them honest. 6 years with TypeScript, React, Node.js, Python and AWS, the last 3 also with LLMs.
+Interfaces people enjoy, backends that survive production, and agents that can act without being trusted blindly: MCP servers, RAG, evals, guardrails. Six years of TypeScript, React, Node.js, Python and AWS, three of them with LLMs, for teams in the US, Europe and Latin America.
 
 <p>
   <a href="https://www.linkedin.com/in/krmenkashi"><img src="https://img.shields.io/badge/LinkedIn-krmenkashi-11161C?style=for-the-badge" alt="LinkedIn: krmenkashi" /></a>
@@ -76,9 +76,16 @@ Most of my work belongs to clients, so here is what changed instead of the code:
 - **Faster SaaS.** Query tuning and caching made the heaviest endpoints of a B2B product 35% faster.
 - **Leads sorted by an agent.** LangGraph and FastAPI save a client more than 20 hours a week.
 
-## How I work
+## What I believe about software
 
-I write the plan first, let Claude Code implement it in small steps, and review every diff. When the AI gets something wrong, I fix the code and then write the missing rule where the next run will see it: the repo instructions, a skill or a CI check.
+**Working is the minimum. I care about what happens when it breaks.**
+
+- **If the database doesn't enforce it, it isn't a rule.** It's a hope with good variable names.
+- **"Success" has to be earned.** A system that reports success when it failed is worse than one that crashes.
+- **Fix the bug once. Then fix what let it in.** A patch closes a ticket. A constraint, a test or a check closes the whole category.
+- **Measure, then talk.** 27 seconds to 6. Layout shift from 0.07 to 0. Everything else is an opinion.
+- **An AI agent is an untrusted user with excellent grammar.** Give it real tools, narrow permissions, and a server that says no.
+- **The best code in a pull request is usually the code it deletes.**
 
 ## For fun
 
