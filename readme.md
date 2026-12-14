@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1200&color=F2B705&center=true&vCenter=true&width=640&height=48&lines=Hi%2C+I'm+Carmen+Cecilia;I+build+full-stack+products;I+teach+Claude+to+use+real+tools;I+also+plant+yellow+flowers" alt="Hi, I'm Carmen Cecilia. I build full-stack products, teach Claude to use real tools, and plant yellow flowers." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1200&color=F2B705&center=true&vCenter=true&width=640&height=48&lines=Hi%2C+I'm+Carmen+Cecilia;I+build+full-stack+products;I+teach+Claude+to+use+real+tools;Going+deeper+into+AI%2C+every+day;I+also+plant+yellow+flowers" alt="Hi, I'm Carmen Cecilia. I build full-stack products, teach Claude to use real tools, go deeper into AI every day, and plant yellow flowers." />
 </p>
 
 # Carmen Cecilia León
@@ -86,6 +86,18 @@ Most of my work belongs to clients, so here is what changed instead of the code:
 - **Measure, then talk.** 27 seconds to 6. Layout shift from 0.07 to 0. Everything else is an opinion.
 - **An AI agent is an untrusted user with excellent grammar.** Give it real tools, narrow permissions, and a server that says no.
 - **The best code in a pull request is usually the code it deletes.**
+
+## Where I'm going
+
+Deeper into artificial intelligence, every single day. A master's degree in AI is next.
+
+The questions that keep me up at night:
+
+- How do you give an agent real power without giving it your trust?
+- How do you prove that an AI system works, instead of feeling that it does?
+- What does software look like when half of its users are not human?
+
+I'd rather build the answers than wait for them.
 
 ## For fun
 
