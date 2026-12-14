@@ -14,9 +14,9 @@
   ~~~~~~|~~~~~~~~~~|~~~~~~~~~~~~~~~~~~~~~~~~
 ```
 
-**Senior software engineer. I build products end to end, and the AI systems inside them.**
+**Senior software engineer. I build the product, the backend that survives it, and the AI that lives inside.**
 
-Interfaces people enjoy, backends that survive production, and agents that can act without being trusted blindly: MCP servers, RAG, evals, guardrails. Six years of TypeScript, React, Node.js, Python and AWS, three of them with LLMs, for teams in the US, Europe and Latin America.
+Six years shipping, three of them teaching language models to behave. I have put agents in production, watched them lie with total confidence, and built the part that catches them.
 
 <p>
   <a href="https://www.linkedin.com/in/krmenkashi"><img src="https://img.shields.io/badge/LinkedIn-krmenkashi-11161C?style=for-the-badge" alt="LinkedIn: krmenkashi" /></a>
@@ -24,11 +24,9 @@ Interfaces people enjoy, backends that survive production, and agents that can a
   <img src="https://img.shields.io/github/followers/kaikrmen?style=for-the-badge&color=11161C&labelColor=11161C&label=followers" alt="GitHub followers" />
 </p>
 
-Open to remote roles, in English and Spanish.
+## Play with my work
 
-## Live projects
-
-Each one runs in public, has its design decisions written down, and lists what it does not do.
+Four services, four languages, all live. Try to break them. I did.
 
 <table>
   <tr>
@@ -61,49 +59,31 @@ Each one runs in public, has its design decisions written down, and lists what i
   </tr>
 </table>
 
-Also here: [portfolio-optimizer](https://github.com/kaikrmen/portfolio-optimizer), a Python API that builds an investment portfolio under a risk limit, and [DreamForge](https://github.com/kaikrmen/Hackathon-AI-Agents-With-Amazon-Bedrock), a hackathon backend with agents on Amazon Bedrock and AWS CDK.
+Also: [a fix merged into TensorPass's AI Connect](https://github.com/tensorpass/aiconnect/pull/362), and [a portfolio optimizer](https://github.com/kaikrmen/portfolio-optimizer) that says no when your risk limit is impossible.
 
-## Open source
+## Behind closed doors
 
-[AI Connect](https://github.com/tensorpass/aiconnect/pull/362): fixed how the SDK reads inline code in AI answers. Merged, with a test that fails without the fix.
+Client code stays private. The numbers don't have to.
 
-## Work behind closed doors
+| | |
+| --- | --- |
+| **60%** | less onboarding time, with a RAG assistant over internal documents |
+| **35%** | faster on the heaviest endpoints of a B2B SaaS |
+| **20+ h** | of manual work gone every week, thanks to one stubborn lead agent |
+| **0** | developers needed for a marketing team to publish pages from Claude |
 
-Most of my work belongs to clients, so here is what changed instead of the code:
-
-- **Pages without a developer.** An MCP server with about 20 tools lets a sales and marketing team publish landing pages from Claude.
-- **Answers from internal documents.** A RAG assistant cut onboarding time by 60% and support tickets by 45%.
-- **Faster SaaS.** Query tuning and caching made the heaviest endpoints of a B2B product 35% faster.
-- **Leads sorted by an agent.** LangGraph and FastAPI save a client more than 20 hours a week.
-
-## What I believe about software
-
-**Working is the minimum. I care about what happens when it breaks.**
+## Things I will defend in code review
 
 - **If the database doesn't enforce it, it isn't a rule.** It's a hope with good variable names.
-- **"Success" has to be earned.** A system that reports success when it failed is worse than one that crashes.
-- **Fix the bug once. Then fix what let it in.** A patch closes a ticket. A constraint, a test or a check closes the whole category.
-- **Measure, then talk.** 27 seconds to 6. Layout shift from 0.07 to 0. Everything else is an opinion.
-- **An AI agent is an untrusted user with excellent grammar.** Give it real tools, narrow permissions, and a server that says no.
+- **An AI agent is an untrusted user with excellent grammar.** Real tools, narrow permissions, and a server that says no.
+- **A system that reports success when it failed is worse than one that crashes.**
 - **The best code in a pull request is usually the code it deletes.**
 
-## Where I'm going
+## Next
 
-Deeper into artificial intelligence, every single day. A master's degree in AI is next.
+Deeper into AI, every day, and then a master's degree in it. I want to know how you prove that an AI system works, instead of feeling that it does.
 
-The questions that keep me up at night:
-
-- How do you give an agent real power without giving it your trust?
-- How do you prove that an AI system works, instead of feeling that it does?
-- What does software look like when half of its users are not human?
-
-I'd rather build the answers than wait for them.
-
-## For fun
-
-[Yellow Flowers](https://kaikrmen.github.io/Yellow-Flowers/) draws flowers for someone you love, and [Virtual Garden](https://github.com/kaikrmen/Flores-Amarillas-V2) lets you plant sunflowers in 3D and water them until they grow.
-
-## Toolbox
+When I'm not doing that, I grow [yellow flowers](https://kaikrmen.github.io/Yellow-Flowers/) and [sunflowers in 3D](https://github.com/kaikrmen/Flores-Amarillas-V2). Someone has to.
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,python,fastapi,go,java,spring,postgres,mongodb,redis,kafka,aws,docker,graphql,flutter&perline=9&theme=dark" alt="TypeScript, React, Next.js, Node.js, NestJS, Python, FastAPI, Go, Java, Spring, PostgreSQL, MongoDB, Redis, Kafka, AWS, Docker, GraphQL, Flutter" />
@@ -113,4 +93,4 @@ I'd rather build the answers than wait for them.
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaikrmen&hide_border=true&background=11161C&ring=F2B705&fire=F2B705&currStreakLabel=F2B705&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9BA7B4&stroke=2A333D" alt="GitHub streak" />
 </p>
 
-Computer engineering at Universidad Rafael Belloso Chacín, and seven Anthropic Academy courses on Claude, MCP and agents.
+<sub>Software engineering, Universidad Rafael Belloso Chacín. Seven Anthropic Academy courses on Claude, MCP and agents. English, Spanish, and sarcasm in both.</sub>
