@@ -67,7 +67,11 @@ Four services, four languages, all live. Try to break them. I did.
   </tr>
 </table>
 
-Also: [a fix merged into TensorPass's AI Connect](https://github.com/tensorpass/aiconnect/pull/362), and [a portfolio optimizer](https://github.com/kaikrmen/portfolio-optimizer) that says no when your risk limit is impossible.
+<a href="https://portfolio-optimizer-3fv4.onrender.com"><img src="img/portfolio-optimizer.png" width="420" alt="A red truck carrying a tall cake on a bumpy road"></a>
+
+And [portfolio-optimizer](https://github.com/kaikrmen/portfolio-optimizer), where each investment is a layer of a cake and risk is the bumpy road. Python and SciPy. [Drive the truck](https://portfolio-optimizer-3fv4.onrender.com) (it naps, so give it a minute to wake up).
+
+I also fix things in other people's code: [one merged into TensorPass's AI Connect](https://github.com/tensorpass/aiconnect/pull/362), and [more on the way](https://github.com/search?q=author%3Akaikrmen+type%3Apr+-user%3Akaikrmen&type=pullrequests).
 
 ## Behind closed doors
 
