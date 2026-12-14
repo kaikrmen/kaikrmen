@@ -95,6 +95,8 @@ Deeper into AI, every day, and then a master's degree in it. I want to know how 
 
 When I'm not doing that, I grow [yellow flowers](https://kaikrmen.github.io/Yellow-Flowers/) and [sunflowers in 3D](https://github.com/kaikrmen/Flores-Amarillas-V2). Someone has to.
 
+<sub>If one of these made your day, you can [water the flowers](https://ko-fi.com/kaikrmen) or [send some sun](https://www.paypal.com/paypalme/kaikrmen).</sub>
+
 <p>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,python,fastapi,go,java,spring,postgres,mongodb,redis,kafka,aws,docker,graphql,flutter&perline=9&theme=dark" alt="TypeScript, React, Next.js, Node.js, NestJS, Python, FastAPI, Go, Java, Spring, PostgreSQL, MongoDB, Redis, Kafka, AWS, Docker, GraphQL, Flutter" />
 </p>
