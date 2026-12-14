@@ -97,6 +97,17 @@ When I'm not doing that, I grow [yellow flowers](https://kaikrmen.github.io/Yell
 
 <sub>If one of these made your day, you can [water the flowers](https://ko-fi.com/kaikrmen) or [send some sun](https://www.paypal.com/paypalme/kaikrmen).</sub>
 
+<details>
+<summary><sub>Or with crypto</sub></summary>
+
+<sub>ETH or USDT, Ethereum network (ERC-20) only:</sub>
+
+```text
+0x7dc2fdffff28373f0f790baa79a8c6e73eaffb5c
+```
+
+</details>
+
 <p>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,python,fastapi,go,java,spring,postgres,mongodb,redis,kafka,aws,docker,graphql,flutter&perline=9&theme=dark" alt="TypeScript, React, Next.js, Node.js, NestJS, Python, FastAPI, Go, Java, Spring, PostgreSQL, MongoDB, Redis, Kafka, AWS, Docker, GraphQL, Flutter" />
 </p>
