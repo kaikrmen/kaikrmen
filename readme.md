@@ -91,9 +91,9 @@ Client code stays private. The numbers don't have to.
 
 Deeper into AI, every day, and then a master's degree in it. I want to know how you prove that an AI system works, instead of feeling that it does.
 
-<a href="https://kaikrmen.github.io/Yellow-Flowers/"><img src="img/yellow-flowers.png" width="420" alt="A sunflower drawn with characters, next to a black cat"></a>
+<a href="https://flores-amarillas-v2.vercel.app"><img src="img/flores-amarillas.png" width="49%" alt="Seven sunflowers in a garden, with a bee and a black cat"></a> <a href="https://kaikrmen.github.io/Yellow-Flowers/"><img src="img/yellow-flowers.png" width="49%" alt="A sunflower drawn with characters, next to a black cat"></a>
 
-When I'm not doing that, I grow [yellow flowers](https://kaikrmen.github.io/Yellow-Flowers/) and [sunflowers in 3D](https://github.com/kaikrmen/Flores-Amarillas-V2). Someone has to.
+When I'm not doing that, I grow [a garden that plays its own music](https://flores-amarillas-v2.vercel.app) and [flowers made of letters](https://kaikrmen.github.io/Yellow-Flowers/). Plant one, put a name on it and send it to someone.
 
 <sub>If one of these made your day, you can [water the flowers](https://ko-fi.com/kaikrmen) or [send some sun](https://www.paypal.com/paypalme/kaikrmen).</sub>
 
