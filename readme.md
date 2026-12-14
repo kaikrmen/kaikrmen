@@ -53,13 +53,13 @@ Four services, four languages, all live. Try to break them. I did.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://grounded-docs-demo.vercel.app"><img src="img/grounded-docs.png" alt="A page to ask questions about a handbook"></a>
+      <a href="https://grounded-docs-demo.vercel.app"><img src="img/grounded-docs.png" alt="A small island with a radio mast, standing in a blue sea"></a>
       <h3><a href="https://github.com/kaikrmen/grounded-docs">grounded-docs</a></h3>
       <p>Answers questions about documents, quotes the passage, and says when the answer is not there. The README reports where it fails.</p>
       <p>Python · FastAPI · hybrid search · evaluation in CI<br><a href="https://grounded-docs-demo.vercel.app">Open the demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ledger-service-kl.vercel.app"><img src="img/ledger-service.png" alt="Accounts and entries that add up to zero"></a>
+      <a href="https://ledger-service-kl.vercel.app"><img src="img/ledger-service.png" alt="A market where a smiling scale weighs the accounts, and they add up to zero"></a>
       <h3><a href="https://github.com/kaikrmen/ledger-service">ledger-service</a></h3>
       <p>A double-entry ledger. The same request is carried out once, and 40 withdrawals at the same moment cannot overdraw an account.</p>
       <p>Java · Spring Boot · PostgreSQL<br><a href="https://ledger-service-kl.vercel.app">Open the demo</a></p>
