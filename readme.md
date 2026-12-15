@@ -71,7 +71,7 @@ Four services, four languages, all live. Try to break them. I did.
 
 And [portfolio-optimizer](https://github.com/kaikrmen/portfolio-optimizer), where each investment is a layer of a cake and risk is the bumpy road. Python and SciPy. [Drive the truck](https://portfolio-optimizer-3fv4.onrender.com) (it naps, so give it a minute to wake up).
 
-I also fix things in other people's code: [one merged into TensorPass's AI Connect](https://github.com/tensorpass/aiconnect/pull/362), and [more on the way](https://github.com/search?q=author%3Akaikrmen+type%3Apr+-user%3Akaikrmen&type=pullrequests).
+I also fix bugs in other people's code. Merged so far: [TanStack AI](https://github.com/TanStack/ai/pull/2501) (a model's refusal arrived as an empty answer), [assistant-ui](https://github.com/assistant-ui/assistant-ui/pull/11332) (one `NaN` in Python dropped a whole tool result) and [TensorPass's AI Connect](https://github.com/tensorpass/aiconnect/pull/362). [More in review](https://github.com/search?q=author%3Akaikrmen+type%3Apr+-user%3Akaikrmen&type=pullrequests).
 
 ## Behind closed doors
 
